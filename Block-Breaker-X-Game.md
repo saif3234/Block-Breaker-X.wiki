@@ -6,7 +6,7 @@ With each strike, the stars grew brighter, until the final block shattered, rele
 
 ## Designs of the  blocks
 
-The Block images we found on google
+The Block images we found on Google
 ![Screenshot 2024-12-03 175028](https://github.com/user-attachments/assets/9ab19752-2d8a-4940-a20d-4699b1a6ef9a)
 ![Screenshot 2024-12-03 175038](https://github.com/user-attachments/assets/bf60f0c0-8514-41cd-9846-f60a2749e41d)
 ![Screenshot 2024-12-03 175111](https://github.com/user-attachments/assets/f8a43842-9d38-4271-9b1c-0222e9848771)
@@ -16,6 +16,8 @@ The Block images we found on google
 then we started to crop them in Adobe Photoshop one by one 
 ![Screenshot 2024-12-03 175844](https://github.com/user-attachments/assets/1a119e57-b005-478a-9d6d-ca4f3de027d4)
 
+
+After that, we gave them a proper name
 
 ![Screenshot 2024-12-03 170351](https://github.com/user-attachments/assets/d2cc1312-771d-43a3-9583-e20bafe290a8)
 
