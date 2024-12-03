@@ -8,5 +8,7 @@ But time is of the essence. With each passing moment, the energy blocks multiply
 The stars await your answer, captain.
 
 ![Screenshot 2024-12-03 110705](https://github.com/user-attachments/assets/a852125c-05ab-4b9f-a8fa-fd9dced21dca)
-first prototype
+prototype
+![Screenshot 2024-12-03 111525](https://github.com/user-attachments/assets/28285ab7-e550-4fad-b55a-ccd83a328ae3)
+this is the bar in pieces so when stretching wont pixilate 
 
