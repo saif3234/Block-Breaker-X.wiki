@@ -6,6 +6,17 @@ With each strike, the stars grew brighter, until the final block shattered, rele
 
 ## Designs of the  blocks
 
+The Block images we found on google
+![Screenshot 2024-12-03 175028](https://github.com/user-attachments/assets/9ab19752-2d8a-4940-a20d-4699b1a6ef9a)
+![Screenshot 2024-12-03 175038](https://github.com/user-attachments/assets/bf60f0c0-8514-41cd-9846-f60a2749e41d)
+![Screenshot 2024-12-03 175111](https://github.com/user-attachments/assets/f8a43842-9d38-4271-9b1c-0222e9848771)
+![Screenshot 2024-12-03 175120](https://github.com/user-attachments/assets/6de2fbfa-ad33-424b-b05c-20d25b5e354e)
+![Screenshot 2024-12-03 175102](https://github.com/user-attachments/assets/d4268afd-694f-4c13-ba1c-5116e993a9e3)
+
+then we started to crop them in Adobe Photoshop one by one 
+![Screenshot 2024-12-03 175844](https://github.com/user-attachments/assets/1a119e57-b005-478a-9d6d-ca4f3de027d4)
+
+
 ![Screenshot 2024-12-03 170351](https://github.com/user-attachments/assets/d2cc1312-771d-43a3-9583-e20bafe290a8)
 
 This is a blue block 
