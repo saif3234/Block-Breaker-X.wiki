@@ -8,4 +8,5 @@ But time is of the essence. With each passing moment, the energy blocks multiply
 The stars await your answer, captain.
 
 ![Screenshot 2024-12-03 110705](https://github.com/user-attachments/assets/a852125c-05ab-4b9f-a8fa-fd9dced21dca)
+first prototype
 
