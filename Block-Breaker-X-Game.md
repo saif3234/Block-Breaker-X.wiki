@@ -7,4 +7,3 @@ But time is of the essence. With each passing moment, the energy blocks multiply
 
 The stars await your answer, captain.
 
-
