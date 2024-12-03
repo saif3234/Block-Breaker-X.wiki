@@ -11,16 +11,22 @@ The stars await your answer, captain.
 
 ![Screenshot 2024-12-03 111525](https://github.com/user-attachments/assets/28285ab7-e550-4fad-b55a-ccd83a328ae3)
 This is blue block
+
 ![Screenshot 2024-12-03 165032](https://github.com/user-attachments/assets/21e82930-38cd-4d05-851a-bded93aaa8eb)
 This is the bronze block
+
 ![Screenshot 2024-12-03 165209](https://github.com/user-attachments/assets/375d0fef-01d6-4a07-9b34-24c868332f16)
 This is the Green block
+
 ![Screenshot 2024-12-03 165318](https://github.com/user-attachments/assets/9497ca10-a7ac-4393-a731-ec634ff8880b)
 This is the grey block
+
 ![Screenshot 2024-12-03 165403](https://github.com/user-attachments/assets/e3878ada-3a55-4475-bbd5-aaadc4088e76)
 This is the orange block
+
 ![Screenshot 2024-12-03 165620](https://github.com/user-attachments/assets/22a2b37a-6f85-4bc6-a9f7-ab68f9149fae)
 This is the purple block
+
 ![Screenshot 2024-12-03 165834](https://github.com/user-attachments/assets/ad98b9b7-c335-463d-ac2b-2482ef862087)
 This is the red block
 
