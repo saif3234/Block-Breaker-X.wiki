@@ -10,7 +10,7 @@ The stars await your answer, captain.
 
 Designs of the  blocks
 
-![Screenshot 2024-12-03 111525](https://github.com/user-attachments/assets/28285ab7-e550-4fad-b55a-ccd83a328ae3)
+![Screenshot 2024-12-03 170351](https://github.com/user-attachments/assets/d2cc1312-771d-43a3-9583-e20bafe290a8)
 
 This is a blue blocks 
 
