@@ -8,17 +8,18 @@ But time is of the essence. With each passing moment, the energy blocks multiply
 The stars await your answer, captain.
 
 
-Designs of the  blocks
+## Designs of the  blocks
 
 ![Screenshot 2024-12-03 170351](https://github.com/user-attachments/assets/d2cc1312-771d-43a3-9583-e20bafe290a8)
 
-This is a blue blocks 
+This is a blue block 
 
-![Screenshot 2024-12-03 165032](https://github.com/user-attachments/assets/21e82930-38cd-4d05-851a-bded93aaa8eb)
+![Screenshot 2024-12-03 170526](https://github.com/user-attachments/assets/6aa8aff3-5f32-4eb8-88b3-25cd04afc7c7)
 
 This is a bronze block
 
-![Screenshot 2024-12-03 165209](https://github.com/user-attachments/assets/375d0fef-01d6-4a07-9b34-24c868332f16)
+![Screenshot 2024-12-03 170605](https://github.com/user-attachments/assets/d51d265a-abac-4b0f-b46d-c6f2b1ea898a)
+
 
 This is a Green block
 
