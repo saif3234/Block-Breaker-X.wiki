@@ -10,9 +10,9 @@ The stars await your answer, captain.
 
 
 ![Screenshot 2024-12-03 111525](https://github.com/user-attachments/assets/28285ab7-e550-4fad-b55a-ccd83a328ae3)
-This is the block colour blue
+This is blue block
 ![Screenshot 2024-12-03 165032](https://github.com/user-attachments/assets/21e82930-38cd-4d05-851a-bded93aaa8eb)
-This is the block colour bronze
+This is the bronze block
 ![Screenshot 2024-12-03 165209](https://github.com/user-attachments/assets/375d0fef-01d6-4a07-9b34-24c868332f16)
 This is the Green block
 ![Screenshot 2024-12-03 165318](https://github.com/user-attachments/assets/9497ca10-a7ac-4393-a731-ec634ff8880b)
