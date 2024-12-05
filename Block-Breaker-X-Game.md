@@ -54,7 +54,7 @@ The image is from Google
 ![Screenshot 2024-12-03 174132](https://github.com/user-attachments/assets/d4898ba1-4beb-4105-8113-b827ffb9bf00)
 
 Then we took the image to Adobe Photoshop and make and do the same as the blocks
-![Screenshot 2024-12-03 173926](https://github.com/user-attachments/assets/f4a9b428-37e7-4dd4-bc8d-4828b29d65a0)
+![Screenshot 2024-12-03 173926](https://github.com/user-attachments/assets/f4a9b428-37e7-4dd4-bc8d-4828b29d65a0) 
 
 
 
