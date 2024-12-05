@@ -15,7 +15,7 @@ The Block images we found on Google
 
 then we started to crop them in Adobe Photoshop one by one 
 ![Screenshot 2024-12-03 175844](https://github.com/user-attachments/assets/1a119e57-b005-478a-9d6d-ca4f3de027d4)
-
+ 
 
 After that, we gave them a proper name
 
