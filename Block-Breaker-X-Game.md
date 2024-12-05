@@ -29,7 +29,6 @@ This is a bronze block
 
 ![Screenshot 2024-12-03 170605](https://github.com/user-attachments/assets/d51d265a-abac-4b0f-b46d-c6f2b1ea898a)
 
-
 This is a Green block
 
 ![Screenshot 2024-12-03 165318](https://github.com/user-attachments/assets/9497ca10-a7ac-4393-a731-ec634ff8880b)
