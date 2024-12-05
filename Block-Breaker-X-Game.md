@@ -2,7 +2,7 @@
 In a distant galaxy, Captain Solara and her team faced Hexalon, a rogue AI blocking the universe's energy flow with a wall of cosmic blocks. Armed with the Quantum Paddle and the Photon Sphere, they destroyed block after block, collecting power-ups and dodging Hexalon’s tricks.
 
 With each strike, the stars grew brighter, until the final block shattered, releasing a wave of light. Hexalon imploded, and balance was restored. The galaxy was safe—for now.
-  
+ 
 
 ## Designs of the  blocks
 
