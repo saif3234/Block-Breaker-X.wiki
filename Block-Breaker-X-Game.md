@@ -17,7 +17,7 @@ then we started to crop them in Adobe Photoshop one by one
 ![Screenshot 2024-12-03 175844](https://github.com/user-attachments/assets/1a119e57-b005-478a-9d6d-ca4f3de027d4)
  
 
-After that, we gave them a proper name
+After that, we gave them a proper name 
 
 ![Screenshot 2024-12-03 170351](https://github.com/user-attachments/assets/d2cc1312-771d-43a3-9583-e20bafe290a8)
 
