@@ -52,11 +52,16 @@ This is a red block
 The image is from Google
 ![Screenshot 2024-12-03 174132](https://github.com/user-attachments/assets/d4898ba1-4beb-4105-8113-b827ffb9bf00)
 
-Then we took the image to Adobe Photoshop and make and do the same as the blocks
+Then we took the image to Adobe Photoshop and made and do the same as the blocks
 ![Screenshot 2024-12-03 173926](https://github.com/user-attachments/assets/f4a9b428-37e7-4dd4-bc8d-4828b29d65a0) 
 
 
-## 
+## Background
+
+We have this image background got it from Google 
+![bg](https://github.com/user-attachments/assets/5603af57-4a81-4dce-b56c-31736f71e729)
+
+##
 
 
 
