@@ -61,7 +61,10 @@ Then we took the image to Adobe Photoshop and made and do the same as the blocks
 We have this image background got it from Google 
 ![bg](https://github.com/user-attachments/assets/5603af57-4a81-4dce-b56c-31736f71e729)
 
-##
+## Sounds 
+
+![Screenshot 2024-12-06 105758](https://github.com/user-attachments/assets/ed3a3a5c-f6b8-482f-a689-f62688095299)
+
 
 
 
