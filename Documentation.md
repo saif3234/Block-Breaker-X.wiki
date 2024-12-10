@@ -4,13 +4,18 @@ Uses the pygame library for 2D game development.
 Game window resolution: 1280x720 pixels.
 Background with scaled image and CRT-style overlay effect.
 
-## Player Mechanics:
+### Game Requirements
+
+This is a simple game played with three keys, the spacebar, the left and the right keys.
+The spacebar can fire and throw the ball up.
+
+### Player Mechanics:
 
 Player-controlled paddle with movement constrained to screen boundaries.
 Can upgrade abilities (speed, size, health, lasers).
 Displays a laser array as visual indicators.
 
-## Ball Mechanics:
+### Ball Mechanics:
 
 Starts inactive; activated by pressing the spacebar.
 Collides with blocks, the player paddle, and window boundaries.
@@ -51,7 +56,7 @@ has a vignette-style CRT overlay for a vintage look.
 ## Needs:
 
 Python 3.x with the pygame library installed is the hardware/software combination.
-The resolution of the machine is adequate to show a window that is 1280x720.
+The machine's resolution is adequate to show a window that is 1280x720.
 
 ## Assets:
 
@@ -60,15 +65,10 @@ Music, lasers, impact, failure, and power-up sound files.
 
 ## Code Organisation: 
 
-The core game loop files, sprites, settings, and surface generation are all organised in a modular fashion.
-Using dictionaries and lists, expandable upgrade and block types are possible.
+The core game loop files, sprites, settings, and surface generation are all organised modularly.
+Using dictionaries and lists, expandable upgrades and block types are possible.
 Arrow keys are used to move the paddle throughout the game.
 Use the spacebar to shoot lasers or activate the ball.
-
-## Game Requirements
-
-This is a simple game played by three keys , the spacebar, the left and the right keys.
-The spacebar has the ability to fire and through th ball up.
 
 
 
