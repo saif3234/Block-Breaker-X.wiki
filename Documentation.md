@@ -21,49 +21,49 @@ Starts inactive; activated by pressing the spacebar.
 Collides with blocks, the player paddle, and window boundaries.
 Handles collisions with different effects (e.g., direction reversal, damage to blocks).
 
-## Blocks:
+### Blocks:
 
 Multiple types of blocks, each with a health level and a colour.
 Blocks are destroyed when their health reaches zero, with a chance to spawn upgrades.
 
-## Upgrades:
+### Upgrades:
 
 Types of upgrades such as speed, laser, heart, and size.
 Collected by colliding with the player's paddle.
 Enhance player abilities dynamically during gameplay.
 
-## Projectiles:
+### Projectiles:
 
 Shoot lasers using the paddle's laser array.
 Blocks are damaged and destroyed by laser interaction.
 
-## Logic of Games:
+### Logic of Games:
 
 keeps track of players' hearts.
 Upon reaching 0 health, the game is terminated.
 Volume control, sound effects (such as laser, collision, and power-ups), and music are all included.
 
-## Block Arrangement:
+### Block Arrangement:
 
 A pre-made block map for level creation that has spaces between blocks.
 Block size scaling is flexible and depends on the map and window setup.
 
-## Style and Graphics:
+### Style and Graphics:
 
 Using SurfaceMaker, dynamic surfaces were produced for the player paddle, blocks, and other elements.
 has a vignette-style CRT overlay for a vintage look.
 
-## Needs:
+### Needs:
 
 Python 3.x with the pygame library installed is the hardware/software combination.
 The machine's resolution is adequate to show a window that is 1280x720.
 
-## Assets:
+### Assets:
 
 Picture files for the backdrop, paddle, ball, missiles, blocks, upgrades, and more.
 Music, lasers, impact, failure, and power-up sound files.
 
-## Code Organisation: 
+### Code Organisation: 
 
 The core game loop files, sprites, settings, and surface generation are all organised modularly.
 Using dictionaries and lists, expandable upgrades and block types are possible.
