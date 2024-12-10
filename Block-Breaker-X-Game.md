@@ -61,6 +61,11 @@ Then we took the image to Adobe Photoshop and made and do the same as the blocks
 We have this image background got it from Google 
 ![bg](https://github.com/user-attachments/assets/5603af57-4a81-4dce-b56c-31736f71e729)
 
+## Bar
+This is the bar of the player which moves left to right
+![Screenshot 2024-12-10 104540](https://github.com/user-attachments/assets/f6be28ea-37fd-4c1a-8af4-9a9222116693)
+
+
 ## Sounds 
 All these sounds are from Pixabay and we have put them in a folder called sounds
 ![Screenshot 2024-12-06 105758](https://github.com/user-attachments/assets/ed3a3a5c-f6b8-482f-a689-f62688095299) 
