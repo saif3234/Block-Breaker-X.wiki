@@ -62,7 +62,8 @@ We have this image background got it from Google
 ![bg](https://github.com/user-attachments/assets/5603af57-4a81-4dce-b56c-31736f71e729)
 
 ## Bar
-This is the bar of the player which moves left to right
+This is the bar we found the image on Google and we cropped the image on Photoshop
+ 
 ![Screenshot 2024-12-10 104540](https://github.com/user-attachments/assets/f6be28ea-37fd-4c1a-8af4-9a9222116693)
 
 
