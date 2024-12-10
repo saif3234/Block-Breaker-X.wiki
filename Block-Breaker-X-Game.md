@@ -67,7 +67,6 @@ The image is from Google images
 This is the bar we found the image on Google and we cropped the image on Photoshop
 
 ![Screenshot 2024-12-10 213845](https://github.com/user-attachments/assets/915ed2b6-fe47-4892-b204-2e271a5902bd)
-![Screenshot 2024-12-10 213845](https://github.com/user-attachments/assets/915ed2b6-fe47-4892-b204-2e271a5902bd)
 ![Screenshot 2024-12-10 104540](https://github.com/user-attachments/assets/f6be28ea-37fd-4c1a-8af4-9a9222116693)
 
 
