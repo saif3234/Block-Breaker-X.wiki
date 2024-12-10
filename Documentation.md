@@ -18,12 +18,12 @@ Handles collisions with different effects (e.g., direction reversal, damage to b
 
 ## Blocks:
 
-Multiple types of blocks, each with a health level and a color.
+Multiple types of blocks, each with a health level and a colour.
 Blocks are destroyed when their health reaches zero, with a chance to spawn upgrades.
-Upgrades:
 
-## Types: 
-speed, laser, heart, size.
+##Upgrades:
+
+Types of upgrades such as speed, laser, heart, and size.
 Collected by colliding with the player's paddle.
 Enhance player abilities dynamically during gameplay.
 
