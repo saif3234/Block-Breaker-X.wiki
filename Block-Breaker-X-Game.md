@@ -63,7 +63,9 @@ We have this image background got it from Google
 
 ## Sounds 
 All these sounds are from pixabay
-![Screenshot 2024-12-06 105758](https://github.com/user-attachments/assets/ed3a3a5c-f6b8-482f-a689-f62688095299)
+![Screenshot 2024-12-06 105758](https://github.com/user-attachments/assets/ed3a3a5c-f6b8-482f-a689-f62688095299) 
+<img width="116" alt="sonds" src="https://github.com/user-attachments/assets/20022e6d-c1b8-4844-a6aa-6bd82a67e28c">
+
 
 
 
