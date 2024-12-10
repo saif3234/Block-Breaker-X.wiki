@@ -64,3 +64,12 @@ The core game loop files, sprites, settings, and surface generation are all orga
 Using dictionaries and lists, expandable upgrade and block types are possible.
 Arrow keys are used to move the paddle throughout the game.
 Use the spacebar to shoot lasers or activate the ball.
+
+## Game Requirements
+
+This is a simple game played by three keys , the spacebar, the left and the right keys.
+The spacebar has the ability to fire and through th ball up.
+
+
+
+ 
