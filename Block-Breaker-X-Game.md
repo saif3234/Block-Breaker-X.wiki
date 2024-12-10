@@ -62,7 +62,9 @@ We have this image background got it from Google
 
 ## Background 2
 The image is from Google Images so the game will look like an old tv flicking.
+![Screenshot 2024-12-10 214443](https://github.com/user-attachments/assets/16fb4c3a-8a50-4c8e-9b75-80a0f427feb3)
 ![tv](https://github.com/user-attachments/assets/7034fbaf-94cf-4070-8db2-dfd7205f9bbb)
+
 
 
 ## Bar
