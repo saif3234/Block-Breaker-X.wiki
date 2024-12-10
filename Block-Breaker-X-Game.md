@@ -17,31 +17,31 @@ then we started to crop them in Adobe Photoshop one by one
 ![Screenshot 2024-12-03 175844](https://github.com/user-attachments/assets/1a119e57-b005-478a-9d6d-ca4f3de027d4)
  
 
-After that, we gave them a proper name 
+After that, we gave them a proper name. 
 
 ![Screenshot 2024-12-03 170351](https://github.com/user-attachments/assets/d2cc1312-771d-43a3-9583-e20bafe290a8)
 
-This is a blue block 
+This is a blue block. 
 
 ![Screenshot 2024-12-03 170526](https://github.com/user-attachments/assets/6aa8aff3-5f32-4eb8-88b3-25cd04afc7c7)
 
-This is a bronze block
+This is a bronze block.
 
 ![Screenshot 2024-12-03 170605](https://github.com/user-attachments/assets/d51d265a-abac-4b0f-b46d-c6f2b1ea898a)
 
-This is a Green block
+This is a Green block.
 
 ![Screenshot 2024-12-03 165318](https://github.com/user-attachments/assets/9497ca10-a7ac-4393-a731-ec634ff8880b)
 
-This is a grey block
+This is a grey block.
 
 ![Screenshot 2024-12-03 165403](https://github.com/user-attachments/assets/e3878ada-3a55-4475-bbd5-aaadc4088e76)
 
-This is a orange block 
+This is an orange block. 
 
 ![Screenshot 2024-12-03 165620](https://github.com/user-attachments/assets/22a2b37a-6f85-4bc6-a9f7-ab68f9149fae)
 
-This is a purple block
+This is a purple block.
 
 ![Screenshot 2024-12-03 165834](https://github.com/user-attachments/assets/ad98b9b7-c335-463d-ac2b-2482ef862087)
 
@@ -55,11 +55,13 @@ The image is from Google
 Then we took the image to Adobe Photoshop and made and do the same as the blocks
 ![Screenshot 2024-12-03 173926](https://github.com/user-attachments/assets/f4a9b428-37e7-4dd4-bc8d-4828b29d65a0) 
 
-
 ## Background
 
 We have this image background got it from Google 
 ![bg](https://github.com/user-attachments/assets/5603af57-4a81-4dce-b56c-31736f71e729)
+
+### Background 2
+The image is from Google images 
 
 ## Bar
 This is the bar we found the image on Google and we cropped the image on Photoshop
@@ -72,7 +74,7 @@ This is the bar we found the image on Google and we cropped the image on Photosh
 ## Sounds 
 All these sounds are from Pixabay and we have put them in a folder called sounds
 ![Screenshot 2024-12-06 105758](https://github.com/user-attachments/assets/ed3a3a5c-f6b8-482f-a689-f62688095299) 
-<img width="116" alt="sonds" src="https://github.com/user-attachments/assets/20022e6d-c1b8-4844-a6aa-6bd82a67e28c">
+<img width="116" alt="sounds" src="https://github.com/user-attachments/assets/20022e6d-c1b8-4844-a6aa-6bd82a67e28c">
 
 
 
