@@ -2,9 +2,11 @@
 In a distant galaxy, Captain Solara and her team faced Hexalon, a rogue AI blocking the universe's energy flow with a wall of cosmic blocks. Armed with the Quantum Paddle and the Photon Sphere, they destroyed block after block, collecting power-ups and dodging Hexalon’s tricks.
 
 With each strike, the stars grew brighter, until the final block shattered, releasing a wave of light. Hexalon imploded, and balance was restored. The galaxy was safe for now.
- 
+# Game design
 
 ## Designs of the  blocks
+
+We decided to do it in different colours because it will look good when the ball hits them. 
 
 The Block images we found on Google
 ![Screenshot 2024-12-03 175028](https://github.com/user-attachments/assets/9ab19752-2d8a-4940-a20d-4699b1a6ef9a)
@@ -46,7 +48,7 @@ This is a purple block.
 ![Screenshot 2024-12-03 165834](https://github.com/user-attachments/assets/ad98b9b7-c335-463d-ac2b-2482ef862087)
 
 This is a red block
-
+ 
 ## Ball 
 
 The image is from Google
@@ -83,6 +85,16 @@ This is the bar we found the image on Google and we cropped the image on Photosh
 All these sounds are from Pixabay and we have put them in a folder called sounds
 ![Screenshot 2024-12-06 105758](https://github.com/user-attachments/assets/ed3a3a5c-f6b8-482f-a689-f62688095299) 
 <img width="116" alt="sounds" src="https://github.com/user-attachments/assets/20022e6d-c1b8-4844-a6aa-6bd82a67e28c">
+
+
+This is the initial state of the game
+![Screenshot 2024-12-11 141201](https://github.com/user-attachments/assets/0ec14864-734f-4131-a98a-919b4436c9e7)
+
+
+
+
+
+
 
 
 
