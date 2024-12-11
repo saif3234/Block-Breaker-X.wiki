@@ -101,10 +101,17 @@ This is the final result
 ![Screenshot 2024-12-11 142016](https://github.com/user-attachments/assets/4630d051-ddc4-4eb6-aeb1-0f3165701e6d)
 
 What we were hoping for
+
 ![Breakout Recharged](https://github.com/user-attachments/assets/4fabac04-b5f1-4c9d-bb16-bf6c62881e1e)
 
-Black Box Testing Grids
+# Black Box Testing Grids
 ![Screenshot 2024-12-11 151021](https://github.com/user-attachments/assets/3a9d7fa8-45d8-4a78-b94c-5ef3e7d8168d)
+
+# UML Class Diagram
+![Screenshot 2024-12-11 154911](https://github.com/user-attachments/assets/786af911-e16e-4ba9-b1f5-9c1daa06dfe2)
+
+
+
 
 
 
