@@ -1,20 +1,18 @@
 # Storytime
-In a distant galaxy, Captain Solara and her team faced Hexalon, a rogue AI blocking the universe's energy flow with a wall of cosmic blocks. Armed with the Quantum Paddle and the Photon Sphere, they destroyed block after block, collecting power-ups and dodging Hexalon’s tricks.
+In the distant future, an enigmatic cosmic entity known as The Architect has stolen the Star Crystals, ancient treasures that maintain the galaxy's equilibrium. The Architect has hidden these crystals between layers of reinforced block grids in intergalactic space.
 
-With each strike, the stars grew brighter, until the final block shattered, releasing a wave of light. Hexalon imploded, and balance was restored. The galaxy was safe for now.
+You, pilot of the Photon Paddle, are humanity's only hope. Your objective is to breach the Architect's defences, recover the Star Crystals, and restore peace to the cosmos using strong energy, an indestructible ball, and power-ups you will discover as you smash the blocks.
 
 # Game design
 
-## Designs of the  blocks
+### Designs of the  blocks
 
 *We decided to do it in different colours because it will look good when the ball hits them. 
 
 The Block images we found on Google
-![Screenshot 2024-12-03 175028](https://github.com/user-attachments/assets/9ab19752-2d8a-4940-a20d-4699b1a6ef9a)
-![Screenshot 2024-12-03 175038](https://github.com/user-attachments/assets/bf60f0c0-8514-41cd-9846-f60a2749e41d)
-![Screenshot 2024-12-03 175111](https://github.com/user-attachments/assets/f8a43842-9d38-4271-9b1c-0222e9848771)
-![Screenshot 2024-12-03 175120](https://github.com/user-attachments/assets/6de2fbfa-ad33-424b-b05c-20d25b5e354e)
-![Screenshot 2024-12-03 175102](https://github.com/user-attachments/assets/d4268afd-694f-4c13-ba1c-5116e993a9e3)
+
+![Screenshot 2024-12-03 175028](https://github.com/user-attachments/assets/9ab19752-2d8a-4940-a20d-4699b1a6ef9a)![Screenshot 2024-12-03 175038](https://github.com/user-attachments/assets/bf60f0c0-8514-41cd-9846-f60a2749e41d)![Screenshot 2024-12-03 175111](https://github.com/user-attachments/assets/f8a43842-9d38-4271-9b1c-0222e9848771)![Screenshot 2024-12-03 175120](https://github.com/user-attachments/assets/6de2fbfa-ad33-424b-b05c-20d25b5e354e)![Screenshot 2024-12-03 175102](https://github.com/user-attachments/assets/d4268afd-694f-4c13-ba1c-5116e993a9e3)
+
 
 then we started to crop them in Adobe Photoshop one by one 
 ![Screenshot 2024-12-03 175844](https://github.com/user-attachments/assets/1a119e57-b005-478a-9d6d-ca4f3de027d4)
@@ -77,7 +75,7 @@ This is the bar we found the image on Google and we cropped the image on Photosh
 ![Screenshot 2024-12-10 104540](https://github.com/user-attachments/assets/f6be28ea-37fd-4c1a-8af4-9a9222116693)
 
 ## Projectile and Laser
-The projectiles are on a website called Nova Skin to use them in our game
+The projectiles are on a website called Nova Skin and we use them in our game
 ![Screenshot 2024-12-11 143544](https://github.com/user-attachments/assets/a853003c-df23-4c34-b144-11a3cf915d7b)
 
 
@@ -100,7 +98,7 @@ This is the initial state of the game
 This is the final result
 ![Screenshot 2024-12-11 142016](https://github.com/user-attachments/assets/4630d051-ddc4-4eb6-aeb1-0f3165701e6d)
 
-What we were hoping for
+What we were hoping that our game would look like this game
 
 ![Breakout Recharged](https://github.com/user-attachments/assets/4fabac04-b5f1-4c9d-bb16-bf6c62881e1e)
 
