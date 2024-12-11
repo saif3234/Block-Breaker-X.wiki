@@ -70,6 +70,4 @@ Using dictionaries and lists, expandable upgrades and block types are possible.
 Arrow keys are used to move the paddle throughout the game.
 Use the spacebar to shoot lasers or activate the ball.
 
-
-
  
