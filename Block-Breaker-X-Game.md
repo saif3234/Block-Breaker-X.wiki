@@ -89,6 +89,10 @@ All these sounds are from Pixabay and we have put them in a folder called sounds
 
 This is the initial state of the game
 ![Screenshot 2024-12-11 141201](https://github.com/user-attachments/assets/0ec14864-734f-4131-a98a-919b4436c9e7)
+This is the final result of what we wanted
+![Screenshot 2024-12-11 142016](https://github.com/user-attachments/assets/4630d051-ddc4-4eb6-aeb1-0f3165701e6d)
+
+
 
 
 
