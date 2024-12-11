@@ -76,9 +76,12 @@ This is the bar we found the image on Google and we cropped the image on Photosh
 ![Screenshot 2024-12-10 213845](https://github.com/user-attachments/assets/915ed2b6-fe47-4892-b204-2e271a5902bd)
 ![Screenshot 2024-12-10 104540](https://github.com/user-attachments/assets/f6be28ea-37fd-4c1a-8af4-9a9222116693)
 
-## Projectiles
+## Projectile and Laser
+The projectiles are on a website called Nova Skin to use them in our game
+![Screenshot 2024-12-11 143544](https://github.com/user-attachments/assets/a853003c-df23-4c34-b144-11a3cf915d7b)
+![projectile](https://github.com/user-attachments/assets/e68dc7ef-5af9-48c1-be53-100f71771ca8)
 
-## Laser
+![laser](https://github.com/user-attachments/assets/29b26e06-4569-44b0-af3f-d3462531eebf)
 
 
 
@@ -88,7 +91,7 @@ All these sounds are from Pixabay and we have put them in a folder called sounds
 <img width="116" alt="sounds" src="https://github.com/user-attachments/assets/20022e6d-c1b8-4844-a6aa-6bd82a67e28c">
 
 
-# Initial state, final result prediction
+# Initial state, final result and what we were hoping for
 
 This is the initial state of the game
 ![Screenshot 2024-12-11 141201](https://github.com/user-attachments/assets/0ec14864-734f-4131-a98a-919b4436c9e7)
@@ -96,8 +99,10 @@ This is the initial state of the game
 This is the final result
 ![Screenshot 2024-12-11 142016](https://github.com/user-attachments/assets/4630d051-ddc4-4eb6-aeb1-0f3165701e6d)
 
-This was our prediction
+what we were hoping for
 ![Breakout Recharged](https://github.com/user-attachments/assets/4fabac04-b5f1-4c9d-bb16-bf6c62881e1e)
+
+
 
 
 
