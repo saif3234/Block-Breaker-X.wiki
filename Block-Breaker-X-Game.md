@@ -79,8 +79,9 @@ This is the bar we found the image on Google and we cropped the image on Photosh
 ## Projectile and Laser
 The projectiles are on a website called Nova Skin to use them in our game
 ![Screenshot 2024-12-11 143544](https://github.com/user-attachments/assets/a853003c-df23-4c34-b144-11a3cf915d7b)
-![projectile](https://github.com/user-attachments/assets/e68dc7ef-5af9-48c1-be53-100f71771ca8)
 
+
+![projectile](https://github.com/user-attachments/assets/e68dc7ef-5af9-48c1-be53-100f71771ca8)
 ![laser](https://github.com/user-attachments/assets/29b26e06-4569-44b0-af3f-d3462531eebf)
 
 
