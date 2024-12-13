@@ -61,13 +61,6 @@ Then we took the image to Adobe Photoshop and made and did the same as the block
 We have this image background got it from Google 
 ![bg](https://github.com/user-attachments/assets/5603af57-4a81-4dce-b56c-31736f71e729)
 
-## Background 2
-The image is from Google Images so the game will look like an old tv flicking.
-![Screenshot 2024-12-10 214443](https://github.com/user-attachments/assets/16fb4c3a-8a50-4c8e-9b75-80a0f427feb3)
-![tv](https://github.com/user-attachments/assets/7034fbaf-94cf-4070-8db2-dfd7205f9bbb)
-
-
-
 ## Bar
 This is the bar we found the image on Google and we cropped the image on Photoshop.
 
