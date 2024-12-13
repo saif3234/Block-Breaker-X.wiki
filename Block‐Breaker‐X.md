@@ -10,6 +10,8 @@ The blocks in the game are created using the create_blocks function.
 
 ### Function:  create_blocks 
 
+![Screenshot 2024-12-13 184020](https://github.com/user-attachments/assets/be2d2fb4-1ea7-42c8-b690-8225a0697d4a)
+
 1. Input Parameters:
 * rows: Number of rows of blocks.
 * cols: Number of columns of blocks.
@@ -41,6 +43,9 @@ Each block's position is determined by its row (row) and column (col) indices:
 
 The ball in the game is created and controlled through the Ball class.
 
+![Screenshot 2024-12-13 184146](https://github.com/user-attachments/assets/3ff5e9ee-a32c-4b6b-ab23-85cc3057b573)
+
+
 1. Attributes:
 * self.radius: The ball's size, set to 10 pixels.
 * self.x and self.y: The initial position of the ball, set to the center of the screen (WIDTH // 2, HEIGHT // 2).
@@ -50,6 +55,10 @@ The ball in the game is created and controlled through the Ball class.
 * self.color: The ball's color, set to red (RED).
 
 ### Movement (move Method):
+This move method handles the ball's movement and its bouncing behavior:
+
+![Screenshot 2024-12-13 184346](https://github.com/user-attachments/assets/8d6f05f6-3b4e-48ac-9809-1ff00131f9ff)
+
 
 1. Updating Position:
 
@@ -62,9 +71,9 @@ The ball in the game is created and controlled through the Ball class.
 * Bottom of the Screen: There is no logic here to handle the bottom boundary, as that is managed in the main game loop (ball resets if it falls off).
 
 
-## Drawing the Ball (draw Method):
+## Drawing the Ball (draw Method) and Rendering the Ball:
 
-###Rendering the Ball:
+![Screenshot 2024-12-13 184634](https://github.com/user-attachments/assets/ce3cf048-7aad-48f2-bc04-b73b36b7ff37)
 
 * It uses pygame.draw.circle to draw the ball on the screen.
 * The ball's position (self.x, self.y), color (self.color), and radius (self.radius) are used to define its appearance.
@@ -73,9 +82,10 @@ The ball in the game is created and controlled through the Ball class.
 
 ### Collision with Paddle:
 
-D* etected in the main game loop. If the ball hits the paddle, its vertical direction (dy) is reversed.
+* Detected in the main game loop. If the ball hits the paddle, its vertical direction (dy) is reversed.
 
 ### Collision with Blocks:
+
 
 * Detected in the main game loop. If the ball hits a block, the block is marked as destroyed, and the ball's vertical direction (dy) is reversed.
 
