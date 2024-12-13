@@ -98,7 +98,8 @@ What we were hoping that our game would look like this game
 ![Breakout Recharged](https://github.com/user-attachments/assets/4fabac04-b5f1-4c9d-bb16-bf6c62881e1e)
 
 # Black Box Testing Grids
-![Screenshot 2024-12-11 151021](https://github.com/user-attachments/assets/3a9d7fa8-45d8-4a78-b94c-5ef3e7d8168d)
+![Screenshot 2024-12-13 134740](https://github.com/user-attachments/assets/f271b195-fe73-4236-ae90-59b31a394e67)
+
 
 
 
