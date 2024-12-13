@@ -96,7 +96,9 @@ This is the initial state of the game
 ![Screenshot 2024-12-11 141201](https://github.com/user-attachments/assets/0ec14864-734f-4131-a98a-919b4436c9e7)
 
 This is the final result
-![Screenshot 2024-12-11 142016](https://github.com/user-attachments/assets/4630d051-ddc4-4eb6-aeb1-0f3165701e6d)
+
+![Screenshot 2024-12-13 125956](https://github.com/user-attachments/assets/e4bbc62b-576f-4cb4-a270-2daf5ed83098)
+
 
 What we were hoping that our game would look like this game
 
@@ -105,8 +107,6 @@ What we were hoping that our game would look like this game
 # Black Box Testing Grids
 ![Screenshot 2024-12-11 151021](https://github.com/user-attachments/assets/3a9d7fa8-45d8-4a78-b94c-5ef3e7d8168d)
 
-# UML Class Diagram
-![Screenshot 2024-12-11 154911](https://github.com/user-attachments/assets/786af911-e16e-4ba9-b1f5-9c1daa06dfe2)
 
 
 
