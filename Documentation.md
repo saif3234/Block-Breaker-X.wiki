@@ -1,4 +1,5 @@
 #Features/Requirements of the Code:
+
 ##Game Setup:
 
 Uses pygame for game development.
@@ -7,6 +8,7 @@ Includes various color definitions for gameplay elements.
 Game Elements:
 
 ##Paddle:
+
 Movable using left and right arrow keys.
 Has attributes for position, size, speed, and color.
 Can collect power-ups to modify width or speed.
