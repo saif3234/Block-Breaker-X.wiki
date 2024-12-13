@@ -1,30 +1,27 @@
-#Features/Requirements of the Code:
-
-##Game Setup:
+Features/Requirements of the Code:
+Game Setup:
 
 Uses pygame for game development.
 Screen dimensions set to 800x600 pixels.
 Includes various color definitions for gameplay elements.
 Game Elements:
 
-##Paddle:
-
+Paddle:
 Movable using left and right arrow keys.
 Has attributes for position, size, speed, and color.
 Can collect power-ups to modify width or speed.
-##Ball:
+Ball:
 Moves autonomously with randomized initial horizontal direction.
 Bounces off walls, paddle, and blocks.
 Resets position if it falls off the screen.
-##locks:
+Blocks:
 Positioned in a grid with configurable rows and columns.
 Destroyed when hit by the ball.
 30% chance of dropping an upgrade when destroyed.
-##Upgrades:
+Upgrades:
 Types: "longer_paddle" and "faster_paddle."
 Fall from destroyed blocks and are collected by the paddle.
-
-##Game Mechanics:
+Game Mechanics:
 
 Ball bounces off walls, paddle, and blocks.
 Paddle collects upgrades to enhance gameplay.
