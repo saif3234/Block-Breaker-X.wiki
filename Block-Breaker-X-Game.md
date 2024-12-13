@@ -90,7 +90,7 @@ This is the initial state of the game
 
 This is the final result
 
-![Screenshot 2024-12-13 125956](https://github.com/user-attachments/assets/e4bbc62b-576f-4cb4-a270-2daf5ed83098)
+![Screenshot 2024-12-13 134835](https://github.com/user-attachments/assets/1d2903be-3883-4bdc-9742-c601d396526a)
 
 
 What we were hoping that our game would look like this game
